@@ -1,0 +1,48 @@
+name: flutter_application_1
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  swipe_cards: ^2.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/splash.png
+    - assets/images/pattern.png
+    - assets/images/logo.png
+    - assets/images/hand.png
+    - assets/images/logo2.png
+    - assets/images/x.png
+    - assets/images/couple.png
+    - assets/images/fb.png
+    - assets/images/apple.png
+    - assets/images/back.png
+    - assets/images/welcome.png
+    - assets/images/profile.png
+    - assets/images/girl profile.png
+    - assets/images/man.png
+    - assets/images/mohammad_ali.png
+    - assets/images/girl.png
+    - assets/images/woman.png
+    - assets/images/heart_filled.png
+    - assets/images/heart_outline.png
+    
+    
+    
+  
